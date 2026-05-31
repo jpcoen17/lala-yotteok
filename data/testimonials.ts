@@ -1,0 +1,58 @@
+import type { Testimonial } from "@/types";
+
+export const testimonials: Testimonial[] = [
+  {
+    id: "1",
+    name: "Salsabila R.",
+    avatar: "🧕",
+    review: "Pedesnya nagih banget sih 😭 Rose tteokbokki-nya creamy parah, udah jadi langganan mingguan!",
+    rating: 5,
+    item: "Rose Tteokbokki",
+    date: "2 hari lalu",
+  },
+  {
+    id: "2",
+    name: "Kevin A.",
+    avatar: "🧑",
+    review: "Ttangkong ppang-nya underrated banget! Crunchy diluar, lembut didalam. Nutella-nya juara!",
+    rating: 5,
+    item: "Ttangkong Ppang Nutella",
+    date: "5 hari lalu",
+  },
+  {
+    id: "3",
+    name: "Dita P.",
+    avatar: "👩",
+    review: "Rabokki Rose-nya juara! Kuah creamynya nempel di mie, bikin nagih terus 🔥",
+    rating: 5,
+    item: "Rabokki Rose",
+    date: "1 minggu lalu",
+  },
+  {
+    id: "4",
+    name: "Yoga S.",
+    avatar: "🧑‍💼",
+    review: "Lala Yotteok is so real! Rasanya authentic Korean street food banget. Harga ramah mahasiswa!",
+    rating: 5,
+    item: "Lala Tteokbokki",
+    date: "1 minggu lalu",
+  },
+  {
+    id: "5",
+    name: "Anisa K.",
+    avatar: "👩‍🎓",
+    review: "Americano Lemon-nya seger banget dipadu sama tteokbokki yang pedes. Perfect combo!",
+    rating: 5,
+    item: "Americano Lemon",
+    date: "2 minggu lalu",
+  },
+  {
+    id: "6",
+    name: "Rian M.",
+    avatar: "👨‍🎤",
+    review: "Combo Small B worth it banget! Ttangkong ppang signature + minuman, kenyang dan puas 🥹",
+    rating: 5,
+    item: "Combo Small B",
+    date: "3 minggu lalu",
+  },
+];
